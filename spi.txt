@@ -1,2 +1,3 @@
 my spi 
  spi is serial pheripheral interface
+ i did small changes 
